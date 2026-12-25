@@ -17,7 +17,7 @@
         midnightBadgeSrc: "assets/images/badges/zutomayo_toggle.png",
         midnightLinkHref: "https://www.youtube.com/watch?v=iyCRK5WfFOI",
         templateCreditHref: "https://github.com/luost26/academic-homepage",
-        noClaudeHref: "random.html#no-claude",
+        noClaudeHref: "random.html#no-claude:~:text=through%20Jekyll%20now.-,No%20Anthropic%20/%20Claude,-%3A%20Following%20Anthropic%27s",
         noClaudeLabel: "No Anthropic / Claude"
     };
 

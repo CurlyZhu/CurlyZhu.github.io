@@ -61,7 +61,8 @@
                 sliderTrack.classList.remove("unlocked");
                 sliderTrack.hidden = false;
             }
-            statusText.textContent = "Slide to the right to reveal CV link (keeping scrapers out)";
+            panel.classList.remove("unlocked");
+            statusText.textContent = "Slide to the right to show CV link";
             resultArea.hidden = true;
             resultArea.innerHTML = "";
         }
@@ -73,12 +74,14 @@
             updateTrackFill(100);
             if (sliderTrack) {
                 sliderTrack.classList.add("unlocked");
+                sliderTrack.hidden = true;
             }
+            panel.classList.add("unlocked");
 
             var url = decodeUrl(CV_ENCODED_URL);
             var isPlaceholder = url.indexOf("REPLACE_WITH_YOUR_CV_FILE_ID") !== -1;
 
-            statusText.textContent = "Verified — CV link ready:";
+            statusText.textContent = "CV link:";
             resultArea.innerHTML = "";
 
             var link = document.createElement("a");
