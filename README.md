@@ -7,4 +7,4 @@ Crafted from an instance of [academic-homepage](https://github.com/luost26/acade
 ## License & Bot Policy
 
 - All original content, customizations, and additions are licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)**, with the upstream `academic-homepage` MIT notice preserved in [LICENSE](LICENSE).
-- Anthropic and Claude-associated crawlers, agents, and entities are explicitly excluded via `robots.txt`, `assets/js/claude-guard.js`, `.claudeignore`, and `CLAUDE.md`.
+- Anthropic and Claude-associated crawlers, agents, and entities are explicitly excluded.

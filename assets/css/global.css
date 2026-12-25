@@ -280,6 +280,10 @@ site-footer {
     opacity: 0.65;
 }
 
+.text-muted {
+    color: #9e9e9e !important;
+}
+
 .cv-gate-panel {
     margin-top: 10px;
     margin-bottom: 6px;
@@ -313,7 +317,7 @@ site-footer {
 .cv-gate-close {
     background: transparent;
     border: none;
-    color: #868686;
+    color: #9e9e9e;
     font-size: 14pt;
     line-height: 1;
     padding: 0 4px;
@@ -423,7 +427,7 @@ site-footer {
     display: block;
     margin-top: 6px;
     font-size: 9pt;
-    color: #868686;
+    color: #9e9e9e;
 }
 
 
