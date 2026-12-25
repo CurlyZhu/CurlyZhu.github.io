@@ -5,11 +5,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Shengqi Zhu</title>
+    <script src="assets/js/claude-guard.js"></script>
+    <script src="assets/js/site-components.js"></script>
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.1/css/academicons.min.css" integrity="sha512-b1ASx0WHgVFL5ZQhTgiPWX+68KjS38Jk87jg7pe+qC7q9YkEtFq0z7xCglv7qGIs/68d3mAp+StfC8WKC5SSAg==" crossorigin="anonymous" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,27 +19,11 @@
     <link rel="stylesheet" href="assets/css/global.css">
 </head>
 <body style="background-color: #121212;">
-    <button class="hamburger" id="hamburger">☰</button>
-
-    <div class="overlay" id="overlay"></div>
-
-    <nav class="sidenav" id="sidenav">
-        <div class="sidenav-header" style="margin-top: 18pt;">
-            <img src="assets/images/photos/cutest_kohane.jpg" alt="Header Logo">
-        </div>
-        
-        <div class="sidenav-menu">
-            <a href="index.html" style="color: #e0e0e0!important;">Home</a>
-            <a href="publications.html" style="color: #e0e0e0!important;">Publications</a>
-            <a href="random.html" class="active" style="color: #e0e0e0!important;">More & Random</a>
-        </div>
-        <div class="sidenav-extras mt-5 mb-0">
-            <img src="assets/images/badges/zutomayo_toggle.png" width="40%" style="margin-left: 30%;">
-        </div>
-        <div class="sidenav-extras mt-2 mb-2" style="margin-left: 12%;">
-            <p style="max-width: 160px; text-align:justify;"><i>Perhaps a day/night mode toggle should have appeared here, but... <br><a target="_blank" href="https://www.youtube.com/watch?v=iyCRK5WfFOI">if only it'd always be midnight.</a></i></p>
-        </div>
-    </nav>
+    <site-sidenav active="random">
+        <noscript>
+            <nav class="sidenav"><div class="sidenav-menu"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="random.html" class="active">More &amp; Random</a></div></nav>
+        </noscript>
+    </site-sidenav>
 
     <!-- <nav id="top-navbar" class="year-nav" style="margin-top: 0;">
         
@@ -130,7 +115,8 @@
 <h3 class="border-bottom border-gray pb-2 mt-5 mb-1">About my website</h3>
     
 <ul>
-    <li>This website originated from <i>a static instance</i> of the <a target="_blank" href="https://github.com/luost26/academic-homepage" target="_blank"> academic-homepage</a> template (i.e., edits are directly made on the generated HTML/CSS/JS source code <i>after</i> Jekyll building the original site), with lots of customization incorporated to fit my own vibes. If you would like to use it as reference/source code, you are welcome to (<a target="_blank" href="https://github.com/CurlyZhu/CurlyZhu.github.io">source code</a>)! Just be aware that the editing could potentially be more tedious, as you no longer edit through Jekyll now.</li>
+    <li>This website originated from <i>a static instance</i> of the <a target="_blank" href="https://github.com/luost26/academic-homepage">academic-homepage</a> template (i.e., edits are directly made on the generated HTML/CSS/JS source code <i>after</i> Jekyll building the original site), with lots of customization incorporated to fit my own vibes. If you would like to use it as reference/source code, you are welcome to (<a target="_blank" href="https://github.com/CurlyZhu/CurlyZhu.github.io">source code</a>, under <a target="_blank" href="https://github.com/CurlyZhu/CurlyZhu.github.io/blob/main/LICENSE">MITNC-1.0</a>)! Just be aware that the editing could potentially be more tedious, as you no longer edit through Jekyll now.</li>
+    <li id="no-claude"><b>No Anthropic / Claude:</b> Following Anthropic's Dec 2026 restrictions on external LLM pretraining research (while exempting its own internal models), this site and repository explicitly exclude Anthropic and Claude-associated crawlers, agents, and entities.</li>
     <li>The "profile picture" is a lovely miniature of <a target="_blank" href="https://www.colorfulstage.com/characters/vividbadsquad/kohane/">Azusawa Kohane</a> from <i>Project Sekai</i>. (So cute!)</li>
     <li>The color theme of the site features 
         <span style="
@@ -164,28 +150,9 @@
 
 
 
-</div>    
-    
-
-
 </div>
 
-<footer class="footer">
-    <div class="container-fluid" style="width: 92%;">
-        <div class="row my-3">
-            <div class="col-6">
-                <div class="text-muted" style="font-size: 10pt;">
-                    <i>Last updated: Nov 2026</i>
-                </div>
-            </div>
-            <div class="col-6">
-                <div class="text-right text-muted" style="font-size: 10pt;">
-                    Crafted from <a href="https://github.com/luost26/academic-homepage" target="_blank"><i class="fas fa-pencil-ruler"></i> academic-homepage</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</footer>
+<site-footer container-width="92%"></site-footer>
 
 
     <!-- Scripts -->
@@ -209,7 +176,6 @@
             });
         });
     </script>
-    <script src="assets/js/side_hamburger_button.js"></script>
     <script src="assets/js/common.js"></script>
 </body>
 </html>
